@@ -6,4 +6,4 @@ PhaFiDyn is an implementation of the phase-field method for simulating damage in
     • ParaView results are available at the following sharing link : https://drive.google.com/file/d/1WQByrmx9p3YasyXKiL6Oxv0hHQXIFxW0/view?usp=drive_link
     • For any questions or suggestions, please contact Jihed ZGHAL (jzghal@parisnanterre.fr) or Abdelmalek BARKI (abarki@parisnanterre.fr).
 
-This implementation was developed as part of the research conducted within the Mechanical Engineering of Materials, Structures, and Systems (M2S2) Division of the “Laboratoire d'Énergétique et de Mécanique Électrique” (LEME-EA4416).
+This implementation was developed as part of the research conducted within the Functional Material Group (FunMat) of the “Laboratoire d'Énergétique et de Mécanique Électrique” (LEME-EA4416).
